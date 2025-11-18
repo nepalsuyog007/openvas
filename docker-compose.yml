@@ -1,0 +1,9 @@
+version: "3.8"
+
+services:
+  openvas:
+    image: mikesplain/openvas
+    container_name: openvas
+    ports:
+      - "443:443"
+    restart: unless-stopped
